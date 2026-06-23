@@ -1,6 +1,6 @@
 # TUM RobMOT Tracking
 
-This repository contains implementation of lastest version of RobMOT ([RobMOT: T-ITS 2025](https://ieeexplore.ieee.org/document/11071990), [MD-KF: RA-L 2026](https://dx.doi.org/10.2139/ssrn.6506777)). You can find the original repository of [RobMOT via Github](https://github.com/MohamedNagyMostafa/RobMOT). Regarding MD-KF paper, kindly wait for the final version that will be shown in RA-L as the paper representation is more concise with interesting :) . For any question related to the repository, feel free to reach me out (Contact is at the end). 
+This repository contains implementation of lastest version of RobMOT ([RobMOT: T-ITS 2025](https://ieeexplore.ieee.org/document/11071990), [MD-KF: RA-L 2026](https://dx.doi.org/10.2139/ssrn.6506777)). You can find the original repository of [RobMOT via Github](https://github.com/MohamedNagyMostafa/RobMOT). Regarding MD-KF paper, kindly wait for the final version that will be shown in RA-L as the paper representation is more concise with interesting :) . For any question related to the repository, feel free to reach me out (Contact is at the end). A video of the node is available [here](https://youtu.be/7x6zwAV08Xc).
 
 ## Dependancy
 
